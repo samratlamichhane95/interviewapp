@@ -1,0 +1,15 @@
+{
+  "name": "interview-copilot",
+  "version": "1.0.0",
+  "description": "AI Interview Copilot for Interviewees",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.22.1",
+    "openai": "^4.104.0",
+    "uuid": "^9.0.1"
+  }
+}
